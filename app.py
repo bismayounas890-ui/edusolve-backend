@@ -20,14 +20,6 @@ try:
     print("🤖 All ML Models Loaded Successfully!")
 except Exception as e:
     print("❌ Model Loading Error:", str(e))
-    @app.route('/', methods=['GET'])
-def home():
-    return jsonify({
-        'status': 'success',
-        'message': 'EduSolve Backend is running!',
-        'endpoint': '/predict'
-    })
-
 @app.route('/predict', methods=['POST'])
 def predict():
     try:
